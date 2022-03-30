@@ -1,5 +1,6 @@
 # Protect files without AIP Client Installed
 
+## Protection would fail by default
 
 If there's no AIP Client installed, there would be no sensitivity button to apply labels. 
 
@@ -11,7 +12,7 @@ outlook:
 
 It would also fail to connect with RMS service to apply template **by default**. 
 
-Logs under _C:\Users\<username>\AppData\Local\Microsoft\MSIPC\Logs_ show the following errors:
+Logs under _C:\Users\\\<username>\AppData\Local\Microsoft\MSIPC\Logs_ show the following errors:
 
 ```
 }}{{[325][msipc]:[Info]:[9080]:[2022-03-30 08:11:05.999]: dnslookupclient.cpp:Microsoft::InformationProtection::DnsLookupClient::LookupDiscoveryService:94`
@@ -69,3 +70,4 @@ DocumentTrackingFeatureState              : Enabled
 ```
 
 After configuration above, connection with 21V RMS service would be recovered.
+
